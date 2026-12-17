@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InstantLog for Android Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #e0e0e0;
+            line-height: 1.7;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+        }
+
+        header {
+            background: rgba(22, 33, 62, 0.95);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .header-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        nav a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .lang-switch {
+            display: flex;
+            gap: 8px;
+            border-left: 2px solid rgba(255, 255, 255, 0.3);
+            padding-left: 15px;
+        }
+
+        .lang-btn {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 6px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .lang-btn.active {
+            background: rgba(255, 255, 255, 0.3);
+            border-color: white;
+        }
+
+        .lang-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 36px;
+            color: #fff;
+            margin-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 15px;
+        }
+
+        h2 {
+            font-size: 22px;
+            color: #aebaf8;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            padding-left: 15px;
+            border-left: 4px solid #764ba2;
+        }
+
+        h3 {
+            font-size: 18px;
+            color: #ccc;
+            margin-top: 20px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .meta-info {
+            background: rgba(102, 126, 234, 0.1);
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #667eea;
+        }
+
+        .meta-info strong {
+            color: #aebaf8;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        section p {
+            color: #ccc;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        ul {
+            margin: 15px 0 15px 25px;
+            color: #ccc;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            line-height: 1.8;
+        }
+
+        a {
+            color: #aebaf8;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #764ba2;
+            text-decoration: underline;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #aebaf8;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        .feature-highlights {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 30px 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .highlight-item {
+            text-align: center;
+            padding: 20px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+        }
+
+        .highlight-icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .highlight-item h4 {
+            color: #aebaf8;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+
+        .highlight-item p {
+            font-size: 14px;
+            color: #aaa;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+
+        .hidden { display: none; }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 10px;
+                width: 100%;
+            }
+
+            .lang-switch {
+                border-left: none;
+                border-top: 2px solid rgba(255, 255, 255, 0.3);
+                padding-left: 0;
+                padding-top: 10px;
+                width: 100%;
+                justify-content: center;
+            }
+
+            h1 { font-size: 28px; }
+            h2 { font-size: 18px; }
+
+            section { padding: 20px; }
+            main { padding: 20px 15px; }
+        }
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedLang = localStorage.getItem('instantlog_lang') || 'en';
+            showLang(savedLang);
+        });
+
+        function showLang(lang) {
+            localStorage.setItem('instantlog_lang', lang);
+
+            document.querySelectorAll('section[id]').forEach(el => el.classList.add('hidden'));
+            const target = document.getElementById(lang);
+            if (target) {
+                target.classList.remove('hidden');
+            }
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.dataset.lang === lang) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">InstantLog</div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="support.html">Support</a>
+                <a href="privacy_policy.html">iOS Privacy</a>
+                <div class="lang-switch">
+                    <button class="lang-btn" data-lang="en" onclick="showLang('en')">English</button>
+                    <button class="lang-btn" data-lang="zh" onclick="showLang('zh')">中文</button>
+                    <button class="lang-btn" data-lang="ja" onclick="showLang('ja')">日本語</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- English Section -->
+        <section id="en">
+            <a href="index.html" class="back-link">← Back to Home</a>
+            <h1>🔒 Privacy Policy (Android)</h1>
+
+            <div class="meta-info">
+                <strong>Effective Date:</strong> To be confirmed before publication
+            </div>
+
+            <p>This Privacy Policy describes how <strong>InstantLog for Android</strong> (the "App"), provided by PiscesStudio ("we", "our", or "us"), handles your information.</p>
+            <p>For iPhone and Apple Watch, see the <a href="privacy_policy.html">iOS Privacy Policy →</a></p>
+
+            <h2>1. Data Collection and Usage</h2>
+            <p>The App has no account, advertising, analytics, or cloud sync, and we do not operate a server that receives your records. We do not sell your data.</p>
+            <h3>📱 Data stored on your device</h3>
+            <p>The following is stored in the App's private storage on your device:</p>
+            <ul>
+                <li>Stamp times, notes, and record types</li>
+                <li>Voice recordings and their times and durations</li>
+                <li>Location coordinates, accuracy, capture time, and parking details, when you use parking features</li>
+                <li>Planned tasks, quick tags, tracked items, auto-fill rules, and settings</li>
+            </ul>
+            <p>Android's automatic app backup is turned off for the App. If you add the home screen widget, your latest note and its time are visible on your home screen.</p>
+            <h3>🗺️ OpenStreetMap</h3>
+            <p>Maps load only after you tap to load them and accept a notice. The App then connects over HTTPS to OpenStreetMap's tile server, which receives your IP address, the map area you view, and an identifier for the App. The map opens around your saved locations, so the viewed area can reveal approximately where they are. Notes and recordings are not sent. Downloaded map images are cached temporarily on your device.</p>
+            <p>For more information, please see the <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">OpenStreetMap Foundation Privacy Policy →</a></p>
+            <h3>🚶 External map apps</h3>
+            <p>When you choose to open a place in a map app or get walking directions, its coordinates are passed to the map app or to Google Maps. That service's own policy then applies, such as <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy →</a></p>
+
+            <h2>2. App Permissions</h2>
+            <p><strong>Basic timestamp logging works without microphone, location, or notification permission.</strong> You can revoke permissions at any time in system Settings.</p>
+            <ul>
+                <li><strong>Microphone:</strong> Used only to record after you start a recording. Leaving the App ends the recording and saves it. Recordings are not sent to us or to a transcription service.</li>
+                <li><strong>Location (precise or approximate):</strong> Used only while the App is open, when you save a parking point or find your car. Ordinary stamps do not attach a location. Without this permission, you can still save the parking time.</li>
+                <li><strong>Notifications:</strong> Used for task and parking reminders, which are scheduled on your device.</li>
+                <li><strong>Run at startup:</strong> Used to restore your reminders after the device restarts.</li>
+                <li><strong>Internet:</strong> Used to load OpenStreetMap maps.</li>
+            </ul>
+
+            <h2>3. Backup and Export</h2>
+            <p>Files are created only when you choose to export, and are saved to the location you pick. If you pick a cloud service, that service will store the file under its own policy.</p>
+            <ul>
+                <li><strong>Full backup (ZIP):</strong> Contains records, location coordinates, recordings, pending tasks, and settings. <strong>The file is not encrypted</strong>, so anyone who obtains it can read its contents.</li>
+                <li><strong>CSV:</strong> Contains times, notes, record types, location coordinates, and the number of recordings, but no audio.</li>
+            </ul>
+
+            <h2>4. Data Retention and Deletion</h2>
+            <p>Your data stays on your device until you delete it. In the App you can delete individual records, a month of records, individual recordings, planned tasks, or the location attached to a record. Deleting a record also deletes its recordings.</p>
+            <p>To remove all local data, clear the App's storage in Android Settings or uninstall the App. Exported files are not removed and must be deleted separately. Because we do not hold your records, we cannot recover or delete them for you.</p>
+
+            <h2>5. Data Security</h2>
+            <p>Your records are kept in storage that Android reserves for the App, and the App's map connections use HTTPS. However, no method of transmission or storage is 100% secure. Please use a screen lock and keep exported files somewhere safe.</p>
+
+            <h2>6. Children's Privacy</h2>
+            <p>The App is not directed to children, and we do not knowingly collect personal information from children.</p>
+
+            <h2>7. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with a new effective date.</p>
+
+            <h2>8. Contact Us</h2>
+            <p>If you have any questions about this Privacy Policy, please contact us. If you email us, we receive your email address and whatever you include in the message, and use them to reply to you.</p>
+            <p><strong>Email:</strong> <a href="mailto:piscesweilun.studio@gmail.com">piscesweilun.studio@gmail.com</a></p>
+        </section>
+
+        <!-- Chinese Section -->
+        <section id="zh" class="hidden">
+            <a href="index.html" class="back-link">← 返回首頁</a>
+            <h1>🔒 隱私權政策（Android 版）</h1>
+
+            <div class="meta-info">
+                <strong>生效日期：</strong> 發布前確認
+            </div>
+
+            <p>本隱私權政策說明 PiscesStudio（以下簡稱「我們」）提供的 <strong>InstantLog 瞬記 Android 版</strong>（以下簡稱「本 App」）如何處理您的資料。</p>
+            <p>iPhone 與 Apple Watch 版請參閱 <a href="privacy_policy.html">iOS 版隱私權政策 →</a></p>
+
+            <h2>1. 資料收集與使用</h2>
+            <p>本 App 沒有帳號、廣告、分析工具或雲端同步，我們也沒有接收您紀錄的伺服器。我們不會販售您的資料。</p>
+            <h3>📱 儲存在裝置上的資料</h3>
+            <p>以下資料儲存在您裝置上的 App 私有空間：</p>
+            <ul>
+                <li>打卡時間、備註與紀錄類型</li>
+                <li>錄音及其錄製時間與長度</li>
+                <li>使用停車功能時的位置座標、精度、定位時間與停車細節</li>
+                <li>待辦任務、快速標籤、追蹤項目、自動填寫規則與設定</li>
+            </ul>
+            <p>本 App 已關閉 Android 的自動備份。若您加入主畫面小工具，最近一筆備註與時間會顯示在主畫面上。</p>
+            <h3>🗺️ OpenStreetMap 地圖</h3>
+            <p>只有在您點選載入並同意提示後，地圖才會載入。此時本 App 會以 HTTPS 連線至 OpenStreetMap 圖磚伺服器，對方會收到您的 IP 位址、瀏覽的地圖範圍，以及本 App 的識別資訊。地圖會以您已儲存的地點為中心開啟，因此瀏覽範圍可能透露這些地點的大致位置。備註與錄音不會傳送。下載的地圖圖片會暫存在您的裝置上。</p>
+            <p>更多資訊請參閱 <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">OpenStreetMap 基金會隱私權政策 →</a></p>
+            <h3>🚶 外部地圖 App</h3>
+            <p>當您選擇以地圖 App 開啟地點或取得步行路線時，該地點的座標會傳給地圖 App 或 Google 地圖，並適用該服務自己的政策，例如 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策 →</a></p>
+
+            <h2>2. App 權限</h2>
+            <p><strong>基本時間打卡不需要麥克風、定位或通知權限。</strong>您可以隨時在系統設定撤銷權限。</p>
+            <ul>
+                <li><strong>麥克風：</strong>只在您主動開始後錄音。離開本 App 時，錄音會結束並儲存。錄音不會傳送給我們或語音轉文字服務。</li>
+                <li><strong>定位（精確或大致位置）：</strong>只在本 App 開啟期間，於您儲存停車點或尋找車輛時使用。一般打卡不會附加位置。未授權時，仍可儲存停車時間。</li>
+                <li><strong>通知：</strong>用於任務與停車提醒，提醒由您的裝置自行排程。</li>
+                <li><strong>開機時執行：</strong>用於裝置重新啟動後恢復提醒。</li>
+                <li><strong>網路：</strong>用於載入 OpenStreetMap 地圖。</li>
+            </ul>
+
+            <h2>3. 備份與匯出</h2>
+            <p>只有在您選擇匯出時才會建立檔案，並儲存到您指定的位置。若您選擇雲端服務，該服務會依其政策保存檔案。</p>
+            <ul>
+                <li><strong>完整備份（ZIP）：</strong>包含紀錄、位置座標、錄音、待辦任務與設定。<strong>檔案未加密</strong>，取得檔案的人都能讀取內容。</li>
+                <li><strong>CSV：</strong>包含時間、備註、紀錄類型、位置座標與錄音數量，不包含音訊。</li>
+            </ul>
+
+            <h2>4. 資料保存與刪除</h2>
+            <p>資料會保留在您的裝置上，直到您刪除為止。您可以在本 App 中刪除單筆紀錄、整月紀錄、單段錄音、待辦任務，或移除紀錄上的位置。刪除紀錄時，其錄音也會一併刪除。</p>
+            <p>若要移除所有本機資料，請在 Android 設定中清除本 App 的儲存空間，或解除安裝本 App。已匯出的檔案不會隨之移除，需另行刪除。由於我們並未持有您的紀錄，無法代您復原或刪除。</p>
+
+            <h2>5. 資料安全</h2>
+            <p>您的紀錄存放在 Android 為本 App 保留的儲存空間，本 App 的地圖連線使用 HTTPS。然而，沒有任何傳輸或儲存方式是百分之百安全的。請使用螢幕鎖定，並妥善保管匯出的檔案。</p>
+
+            <h2>6. 兒童隱私</h2>
+            <p>本 App 並非針對兒童設計，我們也不會故意收集兒童的個人資訊。</p>
+
+            <h2>7. 政策變更</h2>
+            <p>我們可能會不時更新本隱私權政策。變更內容會發布在此頁面，並更新生效日期。</p>
+
+            <h2>8. 聯絡我們</h2>
+            <p>如果您對本隱私權政策有任何疑問，請與我們聯絡。您來信時，我們會收到您的電子郵件地址與信件內容，並用於回覆您。</p>
+            <p><strong>信箱：</strong> <a href="mailto:piscesweilun.studio@gmail.com">piscesweilun.studio@gmail.com</a></p>
+        </section>
+
+        <!-- Japanese Section -->
+        <section id="ja" class="hidden">
+            <a href="index.html" class="back-link">← ホームへ戻る</a>
+            <h1>🔒 プライバシーポリシー（Android 版）</h1>
+
+            <div class="meta-info">
+                <strong>施行日：</strong> 公開前に確定
+            </div>
+
+            <p>本プライバシーポリシーは、PiscesStudio（以下「当社」）が提供する <strong>InstantLog Android 版</strong>（以下「本アプリ」）における、お客様の情報の取り扱いについて説明するものです。</p>
+            <p>iPhone と Apple Watch 版については <a href="privacy_policy.html">iOS 版プライバシーポリシー →</a> をご覧ください。</p>
+
+            <h2>1. データの収集と利用</h2>
+            <p>本アプリにはアカウント、広告、分析ツール、クラウド同期がなく、お客様の記録を受信する当社のサーバーもありません。当社がお客様のデータを販売することはありません。</p>
+            <h3>📱 端末に保存されるデータ</h3>
+            <p>次のデータは、端末内の本アプリ専用領域に保存されます：</p>
+            <ul>
+                <li>スタンプの時刻、メモ、記録の種類</li>
+                <li>録音と、その録音時刻および長さ</li>
+                <li>駐車機能を利用したときの位置座標、精度、測位時刻、駐車の詳細</li>
+                <li>予定タスク、クイックタグ、追跡項目、自動入力ルール、設定</li>
+            </ul>
+            <p>本アプリでは Android の自動バックアップを無効にしています。ホーム画面にウィジェットを追加すると、最新のメモと時刻がホーム画面に表示されます。</p>
+            <h3>🗺️ OpenStreetMap</h3>
+            <p>地図は、お客様が読み込み操作を行い、案内に同意した後にのみ読み込まれます。その際、本アプリは HTTPS で OpenStreetMap のタイルサーバーに接続し、お客様の IP アドレス、表示した地図の範囲、本アプリの識別情報が送信されます。地図は保存した場所を中心に開くため、表示範囲からおおよその場所が分かることがあります。メモと録音は送信されません。ダウンロードした地図画像は端末に一時的に保存されます。</p>
+            <p>詳しくは <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">OpenStreetMap 財団のプライバシーポリシー →</a> をご覧ください。</p>
+            <h3>🚶 外部の地図アプリ</h3>
+            <p>場所を地図アプリで開く、または徒歩経路を表示する操作を行うと、その場所の座標が地図アプリまたは Google マップに渡されます。以降は各サービスのポリシーが適用されます（例：<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google のプライバシーポリシー →</a>）。</p>
+
+            <h2>2. アプリの権限</h2>
+            <p><strong>基本のタイムスタンプ記録には、マイク、位置情報、通知の許可は不要です。</strong>許可はシステム設定でいつでも取り消せます。</p>
+            <ul>
+                <li><strong>マイク：</strong>お客様が録音を開始した場合にのみ使用します。本アプリを離れると録音は終了し、保存されます。録音が当社や文字起こしサービスに送信されることはありません。</li>
+                <li><strong>位置情報（正確またはおおよそ）：</strong>本アプリを開いている間に、駐車位置の保存または車を探す操作を行ったときだけ使用します。通常のスタンプに位置情報は付きません。許可しない場合も、駐車時刻は保存できます。</li>
+                <li><strong>通知：</strong>タスクと駐車のリマインダーに使用します。リマインダーは端末内で設定されます。</li>
+                <li><strong>起動時の実行：</strong>端末の再起動後にリマインダーを復元するために使用します。</li>
+                <li><strong>インターネット：</strong>OpenStreetMap の地図を読み込むために使用します。</li>
+            </ul>
+
+            <h2>3. バックアップと書き出し</h2>
+            <p>ファイルはお客様が書き出しを選んだときにのみ作成され、指定した場所に保存されます。クラウドサービスを指定した場合、ファイルはそのサービスのポリシーに従って保管されます。</p>
+            <ul>
+                <li><strong>完全バックアップ（ZIP）：</strong>記録、位置座標、録音、未完了のタスク、設定が含まれます。<strong>ファイルは暗号化されていない</strong>ため、入手した人は内容を読むことができます。</li>
+                <li><strong>CSV：</strong>時刻、メモ、記録の種類、位置座標、録音数が含まれます。音声は含まれません。</li>
+            </ul>
+
+            <h2>4. データの保存期間と削除</h2>
+            <p>データは、お客様が削除するまで端末に保存されます。本アプリでは、個別の記録、1か月分の記録、個別の録音、予定タスク、記録に付いた位置情報を削除できます。記録を削除すると、その録音も削除されます。</p>
+            <p>端末内のすべてのデータを削除するには、Android の設定で本アプリのストレージを消去するか、本アプリをアンインストールしてください。書き出したファイルは削除されないため、別途削除が必要です。当社はお客様の記録を保有していないため、代わりに復元または削除することはできません。</p>
+
+            <h2>5. データの安全性</h2>
+            <p>記録は Android が本アプリ専用に確保した領域に保存され、本アプリの地図通信には HTTPS を使用します。ただし、100% 安全な送信方法や保存方法はありません。画面ロックを使用し、書き出したファイルは安全な場所に保管してください。</p>
+
+            <h2>6. お子様のプライバシー</h2>
+            <p>本アプリはお子様を対象としておらず、当社がお子様の個人情報を故意に収集することはありません。</p>
+
+            <h2>7. 本ポリシーの変更</h2>
+            <p>当社は必要に応じて本プライバシーポリシーを更新することがあります。変更内容は、新しい施行日とともにこのページに掲載します。</p>
+
+            <h2>8. お問い合わせ</h2>
+            <p>本プライバシーポリシーについてご質問がある場合は、当社までご連絡ください。メールをいただいた場合、当社はメールアドレスと本文の内容を受け取り、返信のために使用します。</p>
+            <p><strong>メール：</strong> <a href="mailto:piscesweilun.studio@gmail.com">piscesweilun.studio@gmail.com</a></p>
+        </section>
+    </main>
+
+    <footer>
+            <p>&copy; 2026 PiscesStudio. All rights reserved.</p>
+    </footer>
+</body>
+</html>
